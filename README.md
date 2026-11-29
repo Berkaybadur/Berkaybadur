@@ -30,7 +30,7 @@
 
 | Proje | Ne gösteriyor? | Teknolojiler |
 | --- | --- | --- |
-| **[PixelCatalogSearch](https://github.com/Berkaybadur/PixelCatalogSearch)** ⭐ | **Baş proje** · E-ticaret katalog arama servisi: facet (kategori/marka/fiyat aralığı), filtre, sıralama, sayfalama, otomatik tamamlama; MongoDB, Elasticsearch, Redis cache-aside ve RabbitMQ/MassTransit adaptörleri; yapay zekâ asistanları için salt okunur MCP sunucusu | .NET 10 · MCP · Elasticsearch · Redis · RabbitMQ · MongoDB |
+| **[PixelCatalogSearch](https://github.com/Berkaybadur/PixelCatalogSearch)** | E-ticaret katalog arama servisi: facet (kategori/marka/fiyat aralığı), filtre, sıralama, sayfalama, otomatik tamamlama; MongoDB, Elasticsearch, Redis cache-aside ve RabbitMQ/MassTransit adaptörleri; yapay zekâ asistanları için salt okunur MCP sunucusu | .NET 10 · MCP · Elasticsearch · Redis · RabbitMQ · MongoDB |
 | **[Lilumi.Art](https://github.com/Berkaybadur/Lilumi.Art)** | El yapımı sanat ürünleri için e-ticaret platformu: Clean Architecture, MVC arayüz + REST API, JWT/Cookie karma kimlik doğrulama, Shopier ürün içe aktarma, SMTP bildirimleri | .NET 10 · ASP.NET Core · MongoDB · Docker |
 | **[EventSourcing](https://github.com/Berkaybadur/EventSourcing)** | Event Sourcing + CQRS referansı: aggregate'ler, MongoDB tabanlı event store (optimistic concurrency), read-model projeksiyonu, 19 test | .NET 10 · Minimal API · MongoDB · MSTest |
 | **[JWTExample](https://github.com/Berkaybadur/JWTExample)** | JWT kimlik doğrulama referansı: refresh token rotasyonu, rol bazlı yetki, admin impersonation, entegrasyon testleri | .NET 10 · ASP.NET Core · MSTest · Scalar |
